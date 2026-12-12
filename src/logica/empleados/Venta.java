@@ -6,6 +6,12 @@ public class Venta {
     double importe;
 
     public Venta(String empleado, String metodoPago, double importe) {
+        if(importe<=0){
+            throw new IllegalArgumentException("El importe debe ser mayor que 0");
+        }
+        if(empleado==null || empleado.isBlank()){
+            throw new IllegalArgumentException("El nombre del empleado no puede estar vacio");
+        }
         this.empleado = empleado;
         this.metodoPago = metodoPago;
         this.importe = importe;

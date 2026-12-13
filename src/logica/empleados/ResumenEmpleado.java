@@ -41,6 +41,7 @@ public class ResumenEmpleado {
         if (v.getMetodoPago().equalsIgnoreCase("Tarjeta")) {
             ventasTarjeta++;
         }
+
     }
 
     public double getMedia() {

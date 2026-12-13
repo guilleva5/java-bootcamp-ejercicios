@@ -1,5 +1,4 @@
 package logica.empleados;
-
 import java.util.ArrayList;
 
 public class VentasEmpleados {
